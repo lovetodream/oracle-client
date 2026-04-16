@@ -3,8 +3,12 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 100;
 	objects = {
+
+/* Begin PBXBuildFile section */
+		064B6C4C2F9105050040B5FF /* OracleNIO in Frameworks */ = {isa = PBXBuildFile; productRef = 064B6C4B2F9105050040B5FF /* OracleNIO */; };
+/* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
 		064B6C2E2F9103D20040B5FF /* PBXContainerItemProxy */ = {
@@ -50,24 +54,19 @@
 /* Begin PBXFrameworksBuildPhase section */
 		064B6C1D2F9103D10040B5FF /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
+				064B6C4C2F9105050040B5FF /* OracleNIO in Frameworks */,
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 		064B6C2A2F9103D20040B5FF /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 		064B6C342F9103D20040B5FF /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
@@ -105,13 +104,12 @@
 			);
 			buildRules = (
 			);
-			dependencies = (
-			);
 			fileSystemSynchronizedGroups = (
 				064B6C222F9103D10040B5FF /* OracleClient */,
 			);
 			name = OracleClient;
 			packageProductDependencies = (
+				064B6C4B2F9105050040B5FF /* OracleNIO */,
 			);
 			productName = OracleClient;
 			productReference = 064B6C202F9103D10040B5FF /* OracleClient.app */;
@@ -134,8 +132,6 @@
 				064B6C302F9103D20040B5FF /* OracleClientTests */,
 			);
 			name = OracleClientTests;
-			packageProductDependencies = (
-			);
 			productName = OracleClientTests;
 			productReference = 064B6C2D2F9103D20040B5FF /* OracleClientTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
@@ -157,8 +153,6 @@
 				064B6C3A2F9103D20040B5FF /* OracleClientUITests */,
 			);
 			name = OracleClientUITests;
-			packageProductDependencies = (
-			);
 			productName = OracleClientUITests;
 			productReference = 064B6C372F9103D20040B5FF /* OracleClientUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
@@ -195,6 +189,9 @@
 			);
 			mainGroup = 064B6C172F9103D10040B5FF;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				064B6C4A2F9105050040B5FF /* XCRemoteSwiftPackageReference "oracle-nio" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 064B6C212F9103D10040B5FF /* Products */;
 			projectDirPath = "";
@@ -210,48 +207,36 @@
 /* Begin PBXResourcesBuildPhase section */
 		064B6C1E2F9103D10040B5FF /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 		064B6C2B2F9103D20040B5FF /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 		064B6C352F9103D20040B5FF /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		064B6C1C2F9103D10040B5FF /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 		064B6C292F9103D20040B5FF /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 		064B6C332F9103D20040B5FF /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
@@ -269,7 +254,7 @@
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		064B6C3F2F9103D20040B5FF /* Debug */ = {
+		064B6C3F2F9103D20040B5FF /* Debug configuration for PBXProject "OracleClient" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -333,7 +318,7 @@
 			};
 			name = Debug;
 		};
-		064B6C402F9103D20040B5FF /* Release */ = {
+		064B6C402F9103D20040B5FF /* Release configuration for PBXProject "OracleClient" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -389,7 +374,7 @@
 			};
 			name = Release;
 		};
-		064B6C422F9103D20040B5FF /* Debug */ = {
+		064B6C422F9103D20040B5FF /* Debug configuration for PBXNativeTarget "OracleClient" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -400,7 +385,17 @@
 				DEVELOPMENT_TEAM = V7ET8TF7ZR;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
@@ -421,7 +416,7 @@
 			};
 			name = Debug;
 		};
-		064B6C432F9103D20040B5FF /* Release */ = {
+		064B6C432F9103D20040B5FF /* Release configuration for PBXNativeTarget "OracleClient" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -432,7 +427,17 @@
 				DEVELOPMENT_TEAM = V7ET8TF7ZR;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
@@ -453,7 +458,7 @@
 			};
 			name = Release;
 		};
-		064B6C452F9103D20040B5FF /* Debug */ = {
+		064B6C452F9103D20040B5FF /* Debug configuration for PBXNativeTarget "OracleClientTests" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
@@ -474,7 +479,7 @@
 			};
 			name = Debug;
 		};
-		064B6C462F9103D20040B5FF /* Release */ = {
+		064B6C462F9103D20040B5FF /* Release configuration for PBXNativeTarget "OracleClientTests" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
@@ -495,7 +500,7 @@
 			};
 			name = Release;
 		};
-		064B6C482F9103D20040B5FF /* Debug */ = {
+		064B6C482F9103D20040B5FF /* Debug configuration for PBXNativeTarget "OracleClientUITests" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
@@ -514,7 +519,7 @@
 			};
 			name = Debug;
 		};
-		064B6C492F9103D20040B5FF /* Release */ = {
+		064B6C492F9103D20040B5FF /* Release configuration for PBXNativeTarget "OracleClientUITests" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
@@ -539,40 +544,60 @@
 		064B6C1B2F9103D10040B5FF /* Build configuration list for PBXProject "OracleClient" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				064B6C3F2F9103D20040B5FF /* Debug */,
-				064B6C402F9103D20040B5FF /* Release */,
+				064B6C3F2F9103D20040B5FF /* Debug configuration for PBXProject "OracleClient" */,
+				064B6C402F9103D20040B5FF /* Release configuration for PBXProject "OracleClient" */,
 			);
-			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 		064B6C412F9103D20040B5FF /* Build configuration list for PBXNativeTarget "OracleClient" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				064B6C422F9103D20040B5FF /* Debug */,
-				064B6C432F9103D20040B5FF /* Release */,
+				064B6C422F9103D20040B5FF /* Debug configuration for PBXNativeTarget "OracleClient" */,
+				064B6C432F9103D20040B5FF /* Release configuration for PBXNativeTarget "OracleClient" */,
 			);
-			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 		064B6C442F9103D20040B5FF /* Build configuration list for PBXNativeTarget "OracleClientTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				064B6C452F9103D20040B5FF /* Debug */,
-				064B6C462F9103D20040B5FF /* Release */,
+				064B6C452F9103D20040B5FF /* Debug configuration for PBXNativeTarget "OracleClientTests" */,
+				064B6C462F9103D20040B5FF /* Release configuration for PBXNativeTarget "OracleClientTests" */,
 			);
-			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 		064B6C472F9103D20040B5FF /* Build configuration list for PBXNativeTarget "OracleClientUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				064B6C482F9103D20040B5FF /* Debug */,
-				064B6C492F9103D20040B5FF /* Release */,
+				064B6C482F9103D20040B5FF /* Debug configuration for PBXNativeTarget "OracleClientUITests" */,
+				064B6C492F9103D20040B5FF /* Release configuration for PBXNativeTarget "OracleClientUITests" */,
 			);
-			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		064B6C4A2F9105050040B5FF /* XCRemoteSwiftPackageReference "oracle-nio" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/lovetodream/oracle-nio.git";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+			traits = (
+				DistributedTracingSupport,
+				_IOTracing,
+				default,
+			);
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		064B6C4B2F9105050040B5FF /* OracleNIO */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 064B6C4A2F9105050040B5FF /* XCRemoteSwiftPackageReference "oracle-nio" */;
+			productName = OracleNIO;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 064B6C182F9103D10040B5FF /* Project object */;
 }
